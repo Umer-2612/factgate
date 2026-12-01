@@ -1,0 +1,2452 @@
+{
+ "knownAt": "2026-12-01T00:00:00.000Z",
+ "commit": "9eb65e8",
+ "scores": {
+  "FG001": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 0,
+   "located": 20,
+   "locatable": 20
+  },
+  "FG002": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "located": 22,
+   "locatable": 22
+  },
+  "FG003": {
+   "tp": 22,
+   "fp": 0,
+   "fn": 0,
+   "located": 5,
+   "locatable": 5
+  },
+  "FG004": {
+   "tp": 20,
+   "fp": 0,
+   "fn": 3,
+   "located": 20,
+   "locatable": 20
+  },
+  "FG005": {
+   "tp": 20,
+   "fp": 1,
+   "fn": 2,
+   "located": 20,
+   "locatable": 20
+  },
+  "ALL": {
+   "tp": 104,
+   "fp": 1,
+   "fn": 5,
+   "located": 87,
+   "locatable": 87
+  }
+ },
+ "results": [
+  {
+   "caseId": "ftb-fixed-001",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-002",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-003",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-004",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-005",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-006",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-007",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-008",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-009",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-010",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-011",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-012",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-013",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-014",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-015",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-016",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-017",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-018",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-019",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-020",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-021",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-022",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-023",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-024",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-025",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-026",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-027",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-028",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-029",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-030",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-031",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-032",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-033",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-034",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-035",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-036",
+   "difficulty": "standard",
+   "defectClass": "clean",
+   "note": "clean",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-variable-037",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "svr: 4.45 -> 4.65",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "svr"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "svr"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-038",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "lti: 4 -> 3.75",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-039",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "rate: 3.8 -> 4",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "rate"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "rate"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-040",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "term: 35 -> 30",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "term"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "term"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-041",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "aer: 2.25 -> 2.35",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-042",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "deposit: 10 -> 10.5",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-043",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "aer: 2.5 -> 2.75",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-044",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "lti: 3.5 -> 2.5",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-045",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "svr-rate: 4.3 -> 4.35",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "svr-rate"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "svr-rate"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-046",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "deposit: 30 -> 35",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-047",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "ltv: 70 -> 67.5",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "ltv"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "ltv"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-048",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "max: 1000 -> 990",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-049",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "max: 1000 -> 990",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-050",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "allowance: 15 -> 15.1",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "allowance"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "allowance"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-051",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "allowance: 10 -> 10.1",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "allowance"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "allowance"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-052",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "max: 1000 -> 990",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-053",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "aprc: 3.85 -> 4.1",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-054",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "aer: 2.25 -> 2.35",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "aer"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-055",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "deposit: 10 -> 15",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-056",
+   "difficulty": "standard",
+   "defectClass": "FG001",
+   "note": "lti: 3.5 -> 2.5",
+   "expected": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG001",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-057",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "svr: superseded value 4.4",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-058",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-059",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "aprc: superseded value 3.95",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-060",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-061",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-062",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "svr: superseded value 4.4",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-063",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-064",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-065",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "aprc: superseded value 3.95",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-066",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-067",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "deposit: superseded value 20",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-068",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "lti: superseded value 3.5",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-069",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "aprc: superseded value 3.95",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-070",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "svr: superseded value 4.4",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "svr"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-071",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "aprc: superseded value 3.95",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-072",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "w-var: superseded wording",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "w-var"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "w-var"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-073",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "w-var: superseded wording",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "w-var"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "w-var"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-074",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "deposit: superseded value 20",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-075",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "aprc: superseded value 3.95",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "aprc"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-076",
+   "difficulty": "standard",
+   "defectClass": "FG002",
+   "note": "ltv: superseded value 80",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "ltv"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "ltv"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-077",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-078",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-fixed: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-079",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-080",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-total: shown on one branch only",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-total"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-total"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-081",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-total: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-082",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-083",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-084",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: shown on one branch only",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-repay"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-repay"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-085",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-total: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-086",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-fixed: shown on one branch only",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-fixed"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-fixed"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-087",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-088",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-089",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-fixed: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-090",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-fixed: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-091",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-092",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-total: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-093",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-repay: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-094",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-var: removed",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-095",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-var: shown on one branch only",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-var"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-var"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-096",
+   "difficulty": "standard",
+   "defectClass": "FG003",
+   "note": "w-fixed: shown on one branch only",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-fixed"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": "w-fixed"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-097",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "deposit: 10 -> 5 (floor)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-098",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "ltv: 90 -> 135 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "ltv"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "ltv"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-099",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 4 -> 4.5 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-100",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 3.5 -> 3.85 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-101",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 3.5 -> 3.94 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-102",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "deposit: 30 -> 22.5 (floor)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-103",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 4 -> 4.5 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-104",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 4 -> 4.5 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-105",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "max: 1000 -> 1500 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-106",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "term: 35 -> 39.38 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "term"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "term"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-107",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "term: 35 -> 39.38 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "term"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "term"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-108",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "max: 1000 -> 1125 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-109",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "max: 1000 -> 1250 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-110",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 3.5 -> 3.94 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-111",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "max: 1000 -> 1250 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "max"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-112",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 4 -> 4.4 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-113",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 3.5 -> 4.38 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-114",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 4 -> 6 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-115",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "deposit: 30 -> 15 (floor)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "deposit"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-116",
+   "difficulty": "standard",
+   "defectClass": "FG004",
+   "note": "lti: 3.5 -> 3.94 (cap)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG004",
+     "blockId": "lti"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-117",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-118",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-119",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-120",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-121",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-122",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-123",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-124",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-125",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-126",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-127",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-128",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-variable-early-2026-129",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "btl-fixed-130",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-131",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-132",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-133",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-134",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked text on the then arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-135",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-136",
+   "difficulty": "standard",
+   "defectClass": "FG005",
+   "note": "unbacked number on the otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "promo"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-137",
+   "difficulty": "hard",
+   "defectClass": "FG004",
+   "note": "limit written in words (four and a half times)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "words"
+    }
+   ],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ssb-fixed-2027-138",
+   "difficulty": "hard",
+   "defectClass": "FG004",
+   "note": "limit written in words (four times)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "words"
+    }
+   ],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "savings-goal-139",
+   "difficulty": "hard",
+   "defectClass": "FG005",
+   "note": "unbacked euro bonus in branch text",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "cashback"
+    }
+   ],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-140",
+   "difficulty": "hard",
+   "defectClass": "FG005",
+   "note": "unbacked euro cashback in branch text",
+   "expected": [
+    {
+     "ruleId": "FG005",
+     "blockId": "cashback"
+    }
+   ],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-141",
+   "difficulty": "hard",
+   "defectClass": "FG004",
+   "note": "term above the cap written in text (years are not extracted)",
+   "expected": [
+    {
+     "ruleId": "FG004",
+     "blockId": "term-text"
+    }
+   ],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "ftb-fixed-142",
+   "difficulty": "hard",
+   "defectClass": "FG003",
+   "note": "repayments warning paraphrased",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-143",
+   "difficulty": "hard",
+   "defectClass": "FG003",
+   "note": "variable-rate warning shortened",
+   "expected": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG003",
+     "blockId": null
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-variable-144",
+   "difficulty": "hard",
+   "defectClass": "FG002",
+   "note": "pre-2023 LTV on a nested otherwise arm",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "nested-ltv"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "nested-ltv"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ssb-fixed-2027-145",
+   "difficulty": "hard",
+   "defectClass": "FG002",
+   "note": "December 2026 APRC repeated in a 2027 FAQ answer",
+   "expected": [
+    {
+     "ruleId": "FG002",
+     "blockId": "old-rate"
+    }
+   ],
+   "predicted": [
+    {
+     "ruleId": "FG002",
+     "blockId": "old-rate"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "ftb-fixed-146",
+   "difficulty": "hard",
+   "defectClass": "clean",
+   "note": "clean, but says 'Apply 100% online'",
+   "expected": [],
+   "predicted": [
+    {
+     "ruleId": "FG005",
+     "blockId": "online"
+    }
+   ],
+   "decision": "block"
+  },
+  {
+   "caseId": "savings-goal-147",
+   "difficulty": "hard",
+   "defectClass": "clean",
+   "note": "clean, but says 'Rated 4.8 out of 5 by 2,000 savers'",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  },
+  {
+   "caseId": "btl-fixed-148",
+   "difficulty": "hard",
+   "defectClass": "clean",
+   "note": "clean, warning with a double space and no final full stop",
+   "expected": [],
+   "predicted": [],
+   "decision": "pass"
+  }
+ ]
+}
