@@ -86,3 +86,11 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
+
+  docker:
+    runs-on: ubuntu-24.04
+    needs: [lint, typecheck]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Build the image
+        run: docker build -t factgate:ci .
