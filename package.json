@@ -22,7 +22,10 @@
     "db:migrate": "tsx src/cli/db-setup.ts",
     "demo": "tsx scripts/demo.ts",
     "start": "node dist/api/main.js",
-    "dev": "tsx src/api/main.ts"
+    "dev": "tsx src/api/main.ts",
+    "eval:corpus": "tsx eval/corpus.ts",
+    "eval": "tsx eval/run.ts",
+    "eval:llm": "tsx eval/llm-drafts.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
