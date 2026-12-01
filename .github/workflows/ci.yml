@@ -46,6 +46,8 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run test:unit
+      - name: Evaluation corpus still runs
+        run: npm run eval > /dev/null
 
   integration:
     runs-on: ubuntu-24.04
