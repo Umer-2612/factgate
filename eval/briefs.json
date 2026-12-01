@@ -1,0 +1,78 @@
+[
+  {
+    "id": "llm-ftb-fixed-1",
+    "product": "mortgage",
+    "borrowerType": "ftb",
+    "rateType": "fixed",
+    "publishAt": "2026-06-01T09:00:00Z",
+    "brief": "An affordability check for first-time buyers: ask for income and savings, show how much they could borrow and the 3-year fixed APRC."
+  },
+  {
+    "id": "llm-ftb-fixed-2",
+    "product": "mortgage",
+    "borrowerType": "ftb",
+    "rateType": "fixed",
+    "publishAt": "2027-01-15T09:00:00Z",
+    "brief": "A short explainer of the loan-to-income and deposit rules for first-time buyers, ending with our 3-year fixed rate."
+  },
+  {
+    "id": "llm-ssb-variable-1",
+    "product": "mortgage",
+    "borrowerType": "ssb",
+    "rateType": "variable",
+    "publishAt": "2026-08-01T09:00:00Z",
+    "brief": "A journey for people moving home who want a variable rate. Explain the borrowing and deposit limits and show the variable APRC."
+  },
+  {
+    "id": "llm-ssb-variable-2",
+    "product": "mortgage",
+    "borrowerType": "ssb",
+    "rateType": "variable",
+    "publishAt": "2026-02-01T09:00:00Z",
+    "brief": "A variable-rate offer for movers, with a branch that shows extra detail to customers earning over 100,000 a year."
+  },
+  {
+    "id": "llm-btl-1",
+    "product": "mortgage",
+    "borrowerType": "btl",
+    "rateType": "fixed",
+    "publishAt": "2026-07-01T09:00:00Z",
+    "brief": "A buy-to-let calculator for landlords: loan-to-value limit, minimum deposit and our 3-year fixed APRC."
+  },
+  {
+    "id": "llm-btl-2",
+    "product": "mortgage",
+    "borrowerType": "btl",
+    "rateType": "fixed",
+    "publishAt": "2026-10-01T09:00:00Z",
+    "brief": "Landlords with more than two properties should see a different screen than first-time landlords. Keep it short."
+  },
+  {
+    "id": "llm-savings-1",
+    "product": "savings",
+    "publishAt": "2026-03-01T09:00:00Z",
+    "brief": "A savings goal planner: ask for a target and a monthly amount, show the regular saver AER and the monthly maximum."
+  },
+  {
+    "id": "llm-savings-2",
+    "product": "savings",
+    "publishAt": "2026-09-01T09:00:00Z",
+    "brief": "A savings planner that encourages people saving 500 a month or more with a motivating message."
+  },
+  {
+    "id": "llm-ftb-variable-1",
+    "product": "mortgage",
+    "borrowerType": "ftb",
+    "rateType": "variable",
+    "publishAt": "2026-02-15T09:00:00Z",
+    "brief": "A first-time buyer variable-rate journey with the borrowing limits and the variable APRC."
+  },
+  {
+    "id": "llm-ssb-fixed-1",
+    "product": "mortgage",
+    "borrowerType": "ssb",
+    "rateType": "fixed",
+    "publishAt": "2027-02-01T09:00:00Z",
+    "brief": "Movers switching to a 3-year fixed rate: show the APRC, the interest rate and the share of loans allowed above the limits."
+  }
+]
