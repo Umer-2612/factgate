@@ -1,0 +1,66 @@
+{
+  "id": "ftb-affordability",
+  "version": 1,
+  "title": "How much could you borrow?",
+  "product": "mortgage",
+  "borrowerType": "ftb",
+  "rateType": "fixed",
+  "publishAt": "2027-01-10T09:00:00Z",
+  "screens": [
+    {
+      "id": "intro",
+      "title": "Your first home",
+      "blocks": [
+        {
+          "type": "text",
+          "id": "lti",
+          "text": "As a first-time buyer you can usually borrow up to 4x your gross income.",
+          "factRefs": ["cbi.mortgage.lti.ftb"]
+        },
+        {
+          "type": "text",
+          "id": "deposit",
+          "text": "You need a deposit of at least 10% of the price.",
+          "factRefs": ["cbi.mortgage.deposit.ftb"]
+        }
+      ]
+    },
+    {
+      "id": "result",
+      "title": "Your result",
+      "blocks": [
+        {
+          "type": "number",
+          "id": "estimate",
+          "label": "Estimated maximum loan",
+          "value": 320000,
+          "unit": "eur",
+          "computedFrom": ["cbi.mortgage.lti.ftb"]
+        },
+        {
+          "type": "number",
+          "id": "aprc",
+          "label": "3-year fixed APRC",
+          "value": 3.85,
+          "unit": "percent",
+          "factRef": "lender.mortgage.fixed3.aprc"
+        },
+        {
+          "type": "disclosure",
+          "id": "w-repay",
+          "text": "Warning: If you do not keep up your repayments you may lose your home."
+        },
+        {
+          "type": "disclosure",
+          "id": "w-total",
+          "text": "Warning: You should consider the total cost of the mortgage and any applicable incentive included in a mortgage offer."
+        },
+        {
+          "type": "disclosure",
+          "id": "w-fixed",
+          "text": "Warning: You may have to pay charges if you pay off a fixed-rate loan early."
+        }
+      ]
+    }
+  ]
+}
