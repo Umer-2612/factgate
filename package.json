@@ -19,7 +19,10 @@
     "test:integration": "vitest run test/integration",
     "coverage": "vitest run --coverage",
     "db:setup": "tsx src/cli/db-setup.ts --seed",
-    "db:migrate": "tsx src/cli/db-setup.ts"
+    "db:migrate": "tsx src/cli/db-setup.ts",
+    "demo": "tsx scripts/demo.ts",
+    "start": "node dist/api/main.js",
+    "dev": "tsx src/api/main.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

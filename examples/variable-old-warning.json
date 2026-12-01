@@ -1,0 +1,46 @@
+{
+  "id": "mover-variable",
+  "version": 1,
+  "title": "Moving home on a variable rate",
+  "product": "mortgage",
+  "borrowerType": "ssb",
+  "rateType": "variable",
+  "publishAt": "2027-01-10T09:00:00Z",
+  "screens": [
+    {
+      "id": "rates",
+      "title": "Our variable rate",
+      "blocks": [
+        {
+          "type": "text",
+          "id": "lti",
+          "text": "Movers can borrow up to 3.5 times their gross income, with a deposit of at least 20%.",
+          "factRefs": ["cbi.mortgage.lti.ssb", "cbi.mortgage.deposit.ssb"]
+        },
+        {
+          "type": "number",
+          "id": "svr",
+          "label": "Variable APRC",
+          "value": 4.45,
+          "unit": "percent",
+          "factRef": "lender.mortgage.variable.aprc"
+        },
+        {
+          "type": "disclosure",
+          "id": "w-repay",
+          "text": "Warning: If you do not keep up your repayments you may lose your home."
+        },
+        {
+          "type": "disclosure",
+          "id": "w-total",
+          "text": "Warning: You should consider the total cost of the mortgage and any applicable incentive included in a mortgage offer."
+        },
+        {
+          "type": "disclosure",
+          "id": "w-var",
+          "text": "Warning: The cost of your monthly repayments may increase."
+        }
+      ]
+    }
+  ]
+}

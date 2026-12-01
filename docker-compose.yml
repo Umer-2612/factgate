@@ -1,0 +1,30 @@
+# Local stack: Postgres 17 plus the API. Sized small on purpose.
+# Usage: cp .env.example .env && docker compose up --build
+services:
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: factgate
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    command: ["postgres", "-c", "shared_buffers=32MB", "-c", "max_connections=30"]
+    ports: ["127.0.0.1:5432:5432"]
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d factgate"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+
+  api:
+    build: .
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      ADMIN_DATABASE_URL: postgres://postgres:${POSTGRES_PASSWORD}@postgres:5432/factgate
+      DATABASE_URL: postgres://factgate_app:${APP_DB_PASSWORD:?set APP_DB_PASSWORD in .env}@postgres:5432/factgate
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD}
+      DEMO_API_KEY_IE: ${DEMO_API_KEY_IE:?set DEMO_API_KEY_IE in .env}
+      DEMO_API_KEY_OTHER: ${DEMO_API_KEY_OTHER:?set DEMO_API_KEY_OTHER in .env}
+    ports: ["127.0.0.1:3000:3000"]
+    mem_limit: 256m
