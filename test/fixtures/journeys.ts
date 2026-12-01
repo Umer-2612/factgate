@@ -83,3 +83,18 @@ export function ftbFixedJourney(extraBlocks: Block[] = []): Journey {
     ],
   };
 }
+
+/** The same journey published in 2027, when the example fixed APRC is 3.85%. */
+export function ftbFixedJourney2027(extraBlocks: Block[] = []): Journey {
+  const base = ftbFixedJourney(extraBlocks);
+  return {
+    ...base,
+    publishAt: "2027-01-10T09:00:00Z",
+    screens: base.screens.map((s) => ({
+      ...s,
+      blocks: s.blocks.map((b) =>
+        b.id === "aprc" && b.type === "number" ? { ...b, value: 3.85 } : b,
+      ),
+    })),
+  };
+}
